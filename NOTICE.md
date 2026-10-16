@@ -73,10 +73,13 @@ baked textures only and is not redistributed as a font file by the site.
 **Icons.** The UI icons are from [Tabler Icons](https://tabler.io/icons)
 (MIT), inlined in `index.html`.
 
-**Thebes SDK runtime.** `sdk/boundary.js` and `sdk/passkey.js` are unmodified
-copies of the browser runtime from the
-[Thebes SDK](https://github.com/Mercatura-Forum/thebes-sdk) (commit `9337c0c`),
-licensed under Apache-2.0.
+**Thebes SDK runtime.** `sdk/boundary.js`, `sdk/passkey.js` and `sdk/recovery.js`
+are unmodified copies of the browser runtime from the
+[Thebes SDK](https://github.com/Mercatura-Forum/thebes-sdk) (tag `v0.5.0`),
+licensed under Apache-2.0. `sdk/noble-ed25519-3.1.0.js` is the unmodified
+`index.js` of [@noble/ed25519](https://github.com/paulmillr/noble-ed25519) 3.1.0
+(MIT License, (c) 2019 Paul Miller), which the SDK runtime loads to sign calls
+in a browser without WebCrypto Ed25519.
 
 **thebes-lib.** `motoko/thebes-lib/` is an unmodified vendored copy of
 [thebes-lib](https://github.com/Mercatura-Forum/thebes-lib) (commit `15aaa13`),
