@@ -15,7 +15,7 @@ routing = "smart"
 
 [canisters.tempo]
 type = "backend-motoko"
-cid = 148286166025860
+cid = 76939984876637
 wasm = "build/tempo.wasm"
 build = 'cd motoko && mops install >/dev/null 2>&1 && mkdir -p ../build && MOC="$(ls "$HOME/.cache/mops/moc/1.4.1/moc" 2>/dev/null | head -1)" && "$MOC" --legacy-persistence $(mops sources) -o ../build/tempo.wasm main.mo'
 
